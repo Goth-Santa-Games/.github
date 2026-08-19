@@ -1,6 +1,6 @@
 ### About
 
-Goth Santa Games is a game development and publishing studio founded by husband and wife duo [Ian Santagata](https://iansantagata.com) and [Kelly Gauthier](https://www.gauthiereditorial.com).
+Goth Santa Games is a game development and publishing studio founded by husband and wife duo [Ian Santagata](https://iansantagata.com) and [Kelly Gauthier](https://gauthiereditorial.com).
 
 ### Goals
 
